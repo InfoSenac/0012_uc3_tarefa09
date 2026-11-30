@@ -3,13 +3,13 @@
 - **Autor(a):** Helvecio
 - **Categoria:** Sistema Operacional
 
-> **Alerta de Segurança:** Descreva o cuidado técnico obrigatório: ex. desconectar da rede elétrica, usar pulseira ESD ou realizar backup antes de alterar partições/registro.
+> **Alerta de Segurança:** Garanta que o computador esteja ligado a um aparelho no 
 
 Explique como identificar dispositivos com falha (Código 10, Código 43) no Gerenciador de Dispositivos, reverter drivers problemáticos e obter pacotes oficiais do fabricante.
 
 ## 1. Sintoma e Diagnóstico Inicial
 
-Explique em 2 ou 3 linhas como o problema se manifesta para o usuário e qual é a causa mais provável.
+Quando o usuário liga uma máquina, a tela da BIOS aparece e são reproduzidos sons de erro, isso é o sinal de que há algum problema de hardware.
 
 ## 2. Ferramentas e Recursos Necessários
 
