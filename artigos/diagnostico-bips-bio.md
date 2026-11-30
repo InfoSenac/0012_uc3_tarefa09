@@ -1,7 +1,7 @@
-# Título Técnico do Diagnóstico ou Reparo
+# Utilizando os sinais sonoros da BIOS para diagnosticar falhas de hardware
 
 - **Autor(a):** Helvecio
-- **Categoria:** Sistema Operacional
+- **Categoria:** Manutenção de Hardware
 
 > **Alerta de Segurança:** Garanta que o computador esteja ligado a um aparelho de som para ouvir os sinais sonoros da BIOS. 
 
@@ -9,12 +9,17 @@ Explique como identificar dispositivos com falha (Código 10, Código 43) no Ger
 
 ## 1. Sintoma e Diagnóstico Inicial
 
-Quando o usuário liga uma máquina, a tela da BIOS aparece e são reproduzidos sons de erro, isso é o sinal de que há algum problema de hardware.
+Quando o usuário liga uma máquina, a tela da BIOS aparece e são reproduzidos sons de erro, isso é o sinal de que há algum problema de hardware (sinal sonoros é gerado pelo POST - Power On Self Test. O nome POST significa "auto-teste de inicialização" e é um processo que ocorre quando o computador é ligado, verificando se os componentes essenciais estão funcionando corretamente antes de iniciar o sistema operacional).
+
+Para cada peça os causadores das falhas podem ser:
+- **Memória RAM:** má conexão, falha de contato, falha de pentes ou slots.
+- **Placa de vídeo:** falha de contato, falha de encaixe, falha de placa ou slot.
+- **Placa-mãe:** falha de contato, falha de encaixe, falha de placa ou slot, falha de BIOS, falha de processador.
 
 ## 2. Ferramentas e Recursos Necessários
 
-- **Hardware / Bancada:** Ex.: Multímetro, pulseira ESD, pendrive bootável ou "Não se aplica (procedimento lógico)"
-- **Software / Utilitário:** Ex.: Prompt de Comando (Admin), Gerenciador de Dispositivos, HWiNFO
+- **Hardware / Bancada:** Ex.: Limpa-contatos, luvas, óculos EPI, pulseira ESD, manual do fabricante dos componentes.
+- **Software / Utilitário:** Ex.: não se aplica.
 
 ### **Significados comuns atribuídos à cada bipe**
 
@@ -31,25 +36,40 @@ Quando o usuário liga uma máquina, a tela da BIOS aparece e são reproduzidos 
 
 ## 3. Procedimento de Solução por componente (Passo a Passo)
 
-### Memória RAM
-1. Primeiro passo objetivo.
-- desligue o PC da tomada, 
-remova os pentes, 
-limpe os contatos e 
-encaixe novamente. 
-- Placa de vídeo: verifique o encaixe no slot, limpe os contatos e confira os cabos de energia e o monitor.
-- Processador e BIOS: revise o encaixe da CPU, o cooler e tente resetar a BIOS para o padrão de fábrica.
-2. Segundo passo objetivo.
+> NOTA: Antes de cada processo de remoção ou limpeza, desligueo o computador e o desplugue da tomada e segure o botão de desligamento por alguns segundos para que a energia residual seja dissipada.\
+> Para a limpeza dos contatos, utilize um pano limpo e alcool isopropílico, evitando o uso de objetos metálicos que possam danificar os componentes.
 
-    ```bash
-    # Insira aqui o comando de diagnóstico/reparo (apague este bloco se o procedimento for 100% visual)
-    ```
+### Memória RAM, passo a passo
 
-3. Terceiro passo objetivo.
+- desligue o PC da tomada
+- remova os pentes de memória
+- limpe os contatos com um pano limpo e álcool isopropílico
+- encaixe novamente
+
+### Placa de vídeo
+
+- desligue o PC da tomada
+- remova a placa de vídeo
+- verifique o encaixe no slot da placa-vídeo
+- limpe os contatos e confira os cabos de energia e o monitor.
+- encaixe novamente
+
+### Processador e BIOS
+
+- desligue o PC da tomada
+- remova o processador
+- revise o encaixe da CPU e do cooler 
+- verifique se há algum pino torto ou danificado no processador
+- limpe os contatos e confira o encaixe do cooler
+- ligue o PC e verifique se o cooler está funcionando corretamente
+- resete a BIOS para o padrão de fábrica.
 
 ## 4. Checklist de Validação (Teste Final)
 
--   Critério técnico 1 que comprova o funcionamento normal
 - Teste um pente por vez ou em outro slot (para RAM).
-
--   Critério técnico 2 que comprova a estabilidade do sistema
+- Teste a placa de vídeo em outro slot ou em outro computador. (para placa de vídeo).
+- Teste o processador em outro slot ou em outro computador.(para processador).
+- Conecte o computador a um aparelho de som para ouvir os sinais sonoros da BIOS.
+- Conecte os componentes novamente e ligue o computador.
+- Verifique se os bipes de erro foram resolvidos.
+- Caso o problema persista, utilize de ferramentas de diagnóstico mais avançadas.
